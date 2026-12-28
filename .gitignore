@@ -1,0 +1,12 @@
+/*
+!/.gitignore
+!/CLAUDE.md
+!/settings.json
+!/keybindings.json
+!/agents/
+!/commands/
+!/skills/
+!/rules/
+!/hooks/
+/skills/synced/
+/skills/.trash/
